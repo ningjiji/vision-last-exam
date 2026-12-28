@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/ind-assembly-error-001"
+version = "0.1.0"
+description = "Audit wheel placement and pin orientation in two assembly recordings and match four inspection records"
+keywords = ["vle", "ind", "digital-fabrication", "assembly-error"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+video_resolution = "1280x720"
+video_fps = 10
+video_duration_sec = 87.7
+audio_removed = true
+face_policy = "strict_zero_face"
+source_platform = "4TU.ResearchData and arXiv"
+source_id = "10.4121/b008dd74-020d-4ea4-a8ba-7bb60769d224.v2 / 2310.17323, Figs. 1, 3, 8"
+source_license = "Apache-2.0 AND CC-BY-4.0"
+reward_rule = "Binary {0, 1}. Both run inspections, pin evidence and the four photo assignments must match exactly."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
