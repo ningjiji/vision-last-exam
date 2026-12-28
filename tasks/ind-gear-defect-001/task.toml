@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/ind-gear-defect-001"
+version = "0.1.0"
+description = "Group repeat damage reports by physical tooth on a rotated printed spur gear"
+keywords = ["vle", "ind", "digital-fabrication", "gear-defect"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+image_count = 8
+image_resolution = "468x468"
+audio_removed = true
+face_policy = "strict_zero_face"
+source_platform = "Hugging Face"
+source_id = "pmchard/3D-ADAM/SpurGear_B_Cut/MechMind-Nano"
+source_license = "CC-BY-NC-SA-4.0"
+reward_rule = "Binary {0, 1}. All reported teeth and the complete partition of eight reports must agree, independent of ordering."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
