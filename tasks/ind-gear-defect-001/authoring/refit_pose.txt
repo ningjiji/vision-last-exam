@@ -1,0 +1,78 @@
+1M2_B_Hole
+  surface N 175000 median / p90 mm / pct within 2 mm
+    initial  0.412  1.568  92.3
+    saved    0.343  0.995  95.2
+    refit    0.343  1.012  95.2
+  sites across 15 trials / trials with identical partition
+    Ward       15..15 / 15
+    assignment 15..15 / 15
+    greedy     15..15 / 15
+  minimum assignment cost gap 477.911 square mm
+3M1_D_Hole
+  surface N 150000 median / p90 mm / pct within 2 mm
+    initial  1.172  6.267  64.7
+    saved    0.404  1.775  91.3
+    refit    0.408  1.772  91.4
+  sites across 15 trials / trials with identical partition
+    Ward       15..15 / 15
+    assignment 15..15 / 15
+    greedy     15..15 / 15
+  minimum assignment cost gap 575.213 square mm
+3M2_C_Cut
+  surface N 150000 median / p90 mm / pct within 2 mm
+    initial  0.352  0.928  95.1
+    saved    0.334  0.811  95.2
+    refit    0.335  0.811  95.2
+  sites across 15 trials / trials with identical partition
+    Ward       15..15 / 15
+    assignment 15..15 / 15
+    greedy     15..15 / 15
+  minimum assignment cost gap 135.238 square mm
+3M2C_D_Hole
+  split 2 raw Ward collisions V34#9 + V34#10
+  split 2 h=8 sites/disagreements 20/11 20/0 21/15
+  split 2 h=8.25 sites/disagreements 20/11 20/0 21/15
+  split 2 h=8.5 sites/disagreements 20/11 20/0 21/15
+  split 4 raw Ward collisions V34#9 + V34#10
+  split 4 h=8 sites/disagreements 20/11 20/0 21/15
+  split 4 h=8.25 sites/disagreements 20/11 20/0 21/15
+  split 4 h=8.5 sites/disagreements 20/11 20/0 21/15
+  surface N 150000 median / p90 mm / pct within 2 mm
+    initial  0.384  1.534  92.7
+    saved    0.306  0.870  95.5
+    refit    0.307  0.900  95.3
+  sites across 15 trials / trials with identical partition
+    Ward       20..20 / 9
+    assignment 20..20 / 15
+    greedy     20..21 / 9
+  minimum assignment cost gap 54.135 square mm
+4M1_D_Cut
+  surface N 150000 median / p90 mm / pct within 2 mm
+    initial  0.758  2.646  82.5
+    saved    0.372  1.927  90.4
+    refit    0.378  1.947  90.3
+  sites across 15 trials / trials with identical partition
+    Ward       20..20 / 15
+    assignment 20..20 / 15
+    greedy     20..20 / 15
+  minimum assignment cost gap 21.779 square mm
+HelicalGear2_A_Hole
+  surface N 80929 median / p90 mm / pct within 2 mm
+    initial  0.569  1.614  93.4
+    saved    0.509  1.266  95.5
+    refit    0.515  1.243  96.1
+  sites across 15 trials / trials with identical partition
+    Ward       7..7 / 15
+    assignment 7..7 / 15
+    greedy     7..7 / 15
+  minimum assignment cost gap 631.415 square mm
+Pooled 37 views and 385 observations
+  surface N 855929 median / p90 mm / pct within 2 mm
+    initial  0.486  2.591  86.4
+    saved    0.359  1.279  93.8
+    refit    0.361  1.296  93.8
+  sites across 15 trials / trials with identical partition
+    Ward       92..92 / 9
+    assignment 92..92 / 15
+    greedy     92..93 / 9
+  minimum assignment cost gap 21.779 square mm

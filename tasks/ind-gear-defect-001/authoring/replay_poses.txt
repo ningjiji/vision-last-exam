@@ -1,0 +1,14 @@
+Unique source records 502 revision index checked True
+1M2_B_Hole | 7 views | 73 masks | 60 visible | all sites 16 | lower 15 upper 15 | diameter 3.6575 mm | min valid samples 44
+  max abs deltas R 0, T 0 mm, center 0.000050 mm | partitions match: visible True, full then restrict True
+3M1_D_Hole | 6 views | 58 masks | 56 visible | all sites 15 | lower 15 upper 15 | diameter 6.5533 mm | min valid samples 165
+  max abs deltas R 0, T 0 mm, center 0.000049 mm | partitions match: visible True, full then restrict True
+3M2_C_Cut | 6 views | 88 masks | 73 visible | all sites 16 | lower 15 upper 15 | diameter 3.3645 mm | min valid samples 122
+  max abs deltas R 0, T 0 mm, center 0.000050 mm | partitions match: visible True, full then restrict True
+3M2C_D_Hole | 6 views | 93 masks | 87 visible | all sites 20 | lower 20 upper 20 | diameter 6.8750 mm | min valid samples 105
+  max abs deltas R 0, T 0 mm, center 0.000050 mm | partitions match: visible True, full then restrict True
+4M1_D_Cut | 6 views | 75 masks | 69 visible | all sites 20 | lower 20 upper 20 | diameter 5.9422 mm | min valid samples 36
+  max abs deltas R 0, T 0 mm, center 0.000050 mm | partitions match: visible True, full then restrict True
+HelicalGear2_A_Hole | 6 views | 41 masks | 40 visible | all sites 7 | lower 7 upper 7 | diameter 5.7042 mm | min valid samples 159
+  max abs deltas R 0, T 0 mm, center 0.000049 mm | partitions match: visible True, full then restrict True
+Minimum feasible inventory under the stated assumptions 92
