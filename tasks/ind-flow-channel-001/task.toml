@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/ind-flow-channel-001"
+version = "0.1.0"
+description = "Audit a printed dispenser, channel cross sections, layer sequences and a dye mixer"
+keywords = ["vle", "ind", "digital-fabrication", "flow-channel"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+image_count = 7
+image_resolution = "2230x960, 238x1452, 406x356, 628x390"
+audio_removed = true
+face_policy = "strict_zero_face"
+source_platform = "arXiv and MDPI"
+source_id = "2608.28534 Fig. 13f / 10.3390/bios12080652 Fig. 3E-F / 10.3390/mi11090873 Fig. 3a"
+source_license = "CC-BY-4.0"
+reward_rule = "Binary {0, 1}. All visual observations, channel states, rechecks, progression and ordered mixer measurements must agree exactly."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
