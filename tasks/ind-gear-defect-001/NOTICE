@@ -6,8 +6,7 @@ Paul Henderson and Gerardo Aragon-Camarasa.
 Dataset: https://doi.org/10.57967/hf/5526
 Source: https://huggingface.co/datasets/pmchard/3D-ADAM
 Paper: https://arxiv.org/abs/2507.07838
-Subcollection: SpurGear_B_Cut/MechMind-Nano. See authoring/sources.json.
-Photos cropped, enlarged, rearranged and annotated with letters and arrows.
+Selected and cropped RGB photographs. The accompanying defect correspondences and registered coordinates were derived from the source annotations and point clouds.
 Original dataset and adapted photographic material licensed under CC BY-NC-SA
 4.0 (noncommercial use with attribution and share-alike required).
 https://creativecommons.org/licenses/by-nc-sa/4.0/
@@ -450,4 +449,3 @@ the avoidance of doubt, this paragraph does not form part of the
 public licenses.
 
 Creative Commons may be contacted at creativecommons.org.
-
